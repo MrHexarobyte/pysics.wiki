@@ -15,3 +15,9 @@ Creates an object with given arguments which are:
 * Position (list of int's) 🔢 - The list consists of 2 integers, x and y. example: `[175,0]` means it is gonna place it in the `175 x` and `0 y`
 * Color (str) 🗒️ - Insert any tkinter supported color. Example: ``"blue"``
 * Name (str) 🗒️ - The objects name. This is for when you create multiple objects or when you want to control an object. _Note: This is required._
+### baba()
+Creates the window and starts the engine.
+* Width (int) 🔢 - Width of the window.
+* Height (int) 🔢 - Height of the window.
+* Window Name (str) 🔢 - Text in the `titlebar` of the window.
+
