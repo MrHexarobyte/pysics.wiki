@@ -8,17 +8,18 @@ Here is an example code of doing this as mentioned in the  <code>readme</code>:
 ```python
 import pysics
 
-particles = [ # Particles in a list. Have to put them in a list.
-    sa.Particle(sa.WIDTH/2, sa.HEIGHT/2, 10, 10), # Creates particle in the middle of the screen with the mass and size of 10
-    sa.Particle(sa.WIDTH/2 - 50, sa.HEIGHT/2 - 100, 5, 10)
+particles = [ # Particles list. Has to be in a list.
+    pysics.Particle(pysics.WIDTH/2, pysics.HEIGHT/2, 10, 10), # Creates a particle in the center of the screen, with the mass and size of 10
+    pysics.Particle(pysics.WIDTH/2 - 50, pysics.HEIGHT/2 - 100, 5, 10)
 ]
 
-cubes = [ # Cubes in a list. You have to put them in a list
-    sa.Cube(sa.WIDTH/2 + 50, sa.HEIGHT/2 + 100,3, 20), # Creates a cube with the mass of 3 and size of 20.
-    sa.Cube(sa.WIDTH/2 + 100, sa.HEIGHT/2 + 150,10, 30)
+cubes = [ # Cubes list, has to be a list
+    pysics.Cube(pysics.WIDTH/2 + 50, pysics.HEIGHT/2 + 100,3, 20), # Creates a cube 50 pixels to the right and 100 pixels down of the center of the screen, with the mass of 3 and size of 20.
+    pysics.Cube(pysics.WIDTH/2 + 100, pysics.HEIGHT/2 + 150,10, 30)
 ]
 
-sa.baba(particle=particles, cube=cubes) # Starts engine
+pysics.baba(particle=particles, cube=cubes) # Starts engine
+
 
 ```
 
