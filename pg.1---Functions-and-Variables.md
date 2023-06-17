@@ -48,3 +48,51 @@ You can create a cube using this constructor: <br>
 
 #### Example Usage:
 pysics.Cube(pysics.WIDTH/2, pysics.HEIGHT/2, 10, 10,color="Red"),
+
+## Getting object values 🦴
+Let's say you have created an object, and you wanna get the x coordinate of it.
+We can do this easily using the type of objects list inside the engine.
+
+For example, lets say we have a particle:
+```python
+particle = [
+    pysics.Particle(pysics.WIDTH/2, pysics.HEIGHT/2, 10, 10,color="Black")
+]
+```
+
+And we execute the engine using the baba() main function:
+```python
+import pysics
+
+particles = [
+    pysics.Particle(pysics.WIDTH/2, pysics.HEIGHT/2, 10, 10,color="Black")
+]
+
+pysics.baba(particle=particles)
+```
+
+This creates an interactive particle in the center of the screen, as you might know allready.
+Now we can get this particles value using the `pyengine.particles[]` list.
+
+```python
+import pysics
+pysics.BG_COLOR = "Red"
+
+particles = [
+    pysics.Particle(pysics.WIDTH/2, pysics.HEIGHT/2, 10, 10,color="Black")
+]
+
+pysics.baba(particle=particles,)
+print(pysics.particles[0].x)
+```
+You can also do other values like y, mass, size, color and outline.
+You can also grab the vx and vy which are where the particle is going.I dont recommend you checking these out 
+unless you know what you are doing.
+
+The same list can be done for cubes which is `pyengine.cubes[]`
+
+_NOTE: The order of the objects in the list are what you have provided in the argument of the baba() main function. So its the list you have_
+_done earlier._
+
+**Thanks for reading!**
+
