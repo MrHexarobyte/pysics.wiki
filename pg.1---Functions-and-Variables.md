@@ -76,7 +76,6 @@ Now we can get this particles value using the `pyengine.particles[]` list.
 
 ```python
 import pysics
-pysics.BG_COLOR = "Red"
 
 particles = [
     pysics.Particle(pysics.WIDTH/2, pysics.HEIGHT/2, 10, 10,color="Black")
@@ -85,6 +84,8 @@ particles = [
 pysics.baba(particle=particles,)
 print(pysics.particles[0].x)
 ```
+This code gets the x value of the first particle given.
+
 You can also do other values like y, mass, size, color and outline.
 You can also grab the vx and vy which are where the particle is going.I dont recommend you checking these out 
 unless you know what you are doing.
