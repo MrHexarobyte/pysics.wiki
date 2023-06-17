@@ -1,7 +1,7 @@
 ## Welcome to <code> PYSICS </code> wiki!
 ### The in-development python physics module.
 
-This module helps you simulate objects physics and create objects inside a window.
+This module helps you simulate objects physics and create interactive, throwable objects inside a window.
 
 Here is an example code of doing this as mentioned in the  <code>readme</code>:
 
